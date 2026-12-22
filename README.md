@@ -2,7 +2,7 @@
 
 > A curated, link-verified survey of **speculative decoding** research — draft, verify, accelerate. Continuously updated.
 
-**Total: ~115 papers · last updated 2026-07-13**
+**Total: ~116 papers · last updated 2026-12-23**
 
 Speculative decoding accelerates autoregressive LLM inference by having a cheap **drafter** propose several tokens that the **target** model verifies in a single forward pass. Done with the right (modified-rejection) sampling, the output distribution is **provably identical** to the target's — speedup for free, with no quality loss. This list organizes the field by *where the draft comes from* and *how it is verified*, from the foundational theory through training-based drafters (Medusa, EAGLE), training-free and self-speculative methods, retrieval/n-gram drafters, tree and multi-draft verification, and specialized targets (MoE, multimodal/VLM, speech, diffusion, reasoning/long-context).
 
@@ -292,7 +292,7 @@ Speculative decoding is now built into the major inference engines — these are
 
 Every entry was checked for link/title correctness (2026-07-13):
 
-- **arXiv IDs**: ~115 papers were verified by a 24-agent pipeline that opens each `arxiv.org/abs/<id>` page, confirms it resolves, and checks the title matches (modulo casing and method-name prefixes). **Every listed ID resolves.**
+- **arXiv IDs**: ~116 papers were verified by a 24-agent pipeline that opens each `arxiv.org/abs/<id>` page, confirms it resolves, and checks the title matches (modulo casing and method-name prefixes). **Every listed ID resolves.**
 - **GitHub links**: the official repo is linked only when it appears on the arXiv abstract page or a verified project site; `/` means no public code was found (never fabricated).
 - **Corrections caught**: `2503.05096` is **AdaSpec** (not "SpecServe" — an outdated name); `2506.14066` was retitled to *TurboSpec* in v3 (kept its original v1 title); Amphista/HASS/SWIFT/etc. had minor title normalization. The EAGLE/Medusa/SpecInfer/REST/Lookahead IDs all match the canonical papers.
 
